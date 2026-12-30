@@ -1,4 +1,4 @@
-# Fisch Macro
+# Fisch Macro MacOS
 
 A Mac app that fishes for you in the Roblox game Fisch: auto fish, auto cast and auto equip rod.
 
