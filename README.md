@@ -1,4 +1,5 @@
 # Fisch Macro MacOS
+![image alt](https://github.com/Vessperionss/fisch-macro-MacOS/blob/2af0b207896a97d5e9c298c940deb1cc8f9eb16b/Vesper%E2%80%99s%20Macro%20Neon%20Fish%20Banner.png)
 
 A Mac app that fishes for you in the Roblox game Fisch: auto fish, auto cast and auto equip rod.
 
