@@ -1,0 +1,66 @@
+name: Something isn't working
+description: Casting, shaking, reeling, installing or updating goes wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please update to the [newest version](https://github.com/Vessperionss/fisch-macro-MacOS/releases/latest) first. It may already be fixed.
+        This page is public: hide player names and chat in pictures and videos.
+  - type: dropdown
+    id: part
+    attributes:
+      label: What goes wrong?
+      multiple: true
+      options:
+        - Casting
+        - The SHAKE part
+        - Reeling (the bar and the fish)
+        - Equipping the rod
+        - Picture mode
+        - Permissions or installing
+        - Updating
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what should have happened?
+      placeholder: It casts, but when the reel starts the bar doesn't move.
+    validations:
+      required: true
+  - type: input
+    id: rod
+    attributes:
+      label: Which rod and enchant?
+      placeholder: Candy Cane-Clobber, no enchant
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Fisch Macro
+      placeholder: 1.30.45
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      description: Apple menu > About This Mac
+      placeholder: MacBook Air M2, macOS 15.5
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Often
+        - Sometimes
+        - Only once
+  - type: textarea
+    id: media
+    attributes:
+      label: Picture or short screen recording
+      description: Drag it in here. This helps the most.
